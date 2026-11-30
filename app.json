@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "Ignite Gym",
+    "slug": "ignite-gym",
+    "scheme": "ignitegym",
+    "plugins": ["expo-notifications"]
+  }
+}
