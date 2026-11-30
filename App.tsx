@@ -47,14 +47,14 @@ export default function App() {
   const [history, set] = useList<string>(),
     [workout, select] = useState("Agachamento");
   useEffect(() => {
-    const open = (url: string | null) => {
+    const open = (url: string | null | undefined) => {
       if (url?.startsWith("ignitegym://workout/"))
         select(decodeURIComponent(url.slice(20)));
     };
     Linking.getInitialURL().then(open);
     const link = Linking.addEventListener("url", (e) => open(e.url));
     const notice = Notifications.addNotificationResponseReceivedListener((e) =>
-      select(String(e.notification.request.content.data.exercise)),
+      select(String(e.notification.request.content.data?.exercise ?? "Agachamento")),
     );
     return () => {
       link.remove();
