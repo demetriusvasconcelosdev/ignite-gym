@@ -19,11 +19,11 @@ Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
 <!-- fluxo -->
 ## Fluxo da aplicação
 
-Escolha Supino e conclua o treino. O histórico passa a mostrar o exercício com data e hora.
+Escolha Supino em vez do exercício inicial e conclua o treino. O histórico registra o exercício selecionado com a data e a hora.
 
-_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+_Interface executada localmente com React Native Web. A captura não inclui recursos nativos, como notificações e alertas do sistema._
 
-| Seleção de exercícios | Treino de supino no histórico |
-| --- | --- |
-| <img src="docs/fluxo/1.png" width="310" alt="Seleção de exercícios"> | <img src="docs/fluxo/2.png" width="310" alt="Treino de supino no histórico"> |
+| Seleção inicial | Supino selecionado | Treino registrado |
+| --- | --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Seleção inicial"> | <img src="docs/fluxo/2.png" width="310" alt="Supino selecionado"> | <img src="docs/fluxo/3.png" width="310" alt="Treino registrado"> |
 <!-- /fluxo -->
